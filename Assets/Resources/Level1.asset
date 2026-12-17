@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e05540d150ff5edca37ddf112a2c7c2b, type: 3}
+  m_Name: Level1
+  m_EditorClassIdentifier: 
+  district: "Учебный двор"
+  briefing: "Освой бег, прыжок, скольжение и рывок. Следуй за светящимися стрелками."
+  targetSeconds: 210
+  modules: 36
+  checkpoints: 2
+  seed: 713
+  accent: {r: 0.05, g: 0.95, b: 0.85, a: 1}
